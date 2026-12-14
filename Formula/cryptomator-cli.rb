@@ -7,20 +7,20 @@ class CryptomatorCli < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/cryptomator/cli/releases/download/0.6.1/cryptomator-cli-0.6.1-mac-arm64.zip"
-      sha256 "9252f8765db5068931d78f1ee74f7fe4d653605bf691d30e05c119eb5fa5d0d3"
+      url "https://github.com/cryptomator/cli/releases/download/0.7.0/cryptomator-cli-0.7.0-mac-arm64.zip"
+      sha256 "f8d2ed3394ebfa8497b8c761339e43d688537661bed36fc41eb6f80a81a4dbd8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cryptomator/cli/releases/download/0.6.1/cryptomator-cli-0.6.1-linux-aarch64.zip"
-      sha256 "f8c493abefafd1d55903e20cbec281587dc70d7a9d5c5817b33f777204dd80ed"
+      url "https://github.com/cryptomator/cli/releases/download/0.7.0/cryptomator-cli-0.7.0-linux-aarch64.zip"
+      sha256 "760ccdb3866658ef92266709e45f062fc55764f7c5a8994b955a384b3bdf7b57"
     end
 
     on_intel do
-      url "https://github.com/cryptomator/cli/releases/download/0.6.1/cryptomator-cli-0.6.1-linux-x64.zip"
-      sha256 "fa660d4e64bba2fa65526c0788ece7bece9a5a9813fab215c4f6402615d02cdb"
+      url "https://github.com/cryptomator/cli/releases/download/0.7.0/cryptomator-cli-0.7.0-linux-x64.zip"
+      sha256 "843f9cfa0a147161464cb35e2e420849ea144a57e64e96fea35d7475389e3d5d"
     end
   end
 
