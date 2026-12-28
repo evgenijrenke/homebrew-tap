@@ -52,6 +52,8 @@ jobs:
             echo "An update PR already exists for $VERSION." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
+          # Remove stale remote branch left by a previous failed run.
+          git push origin --delete "$branch" 2>/dev/null || true
           git switch -c "$branch"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
